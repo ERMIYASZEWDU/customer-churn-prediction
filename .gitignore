@@ -127,8 +127,8 @@ Desktop.ini
 *.log
 *.bak
 
-# Model artifacts (optional - you might want to track these)
-# *.pkl
+# Model artifacts (large files - will be uploaded separately)
+*.pkl
 # *.joblib
 # *.h5
 # *.pb
